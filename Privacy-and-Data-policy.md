@@ -1,56 +1,122 @@
+# PhyloCloud Privacy Policy
+Our Company is part of the Our Company Group which includes Our Company International and Our Company Direct. This privacy policy will explain how our organization uses the personal data we collect from you when you use our website.
 
-# PhyloCloud Data Protection
-This Privacy Notice explains what personal data is collected by the PhyloCloud service you are requesting, for what purposes, how it is processed, and how we keep it secure.
+Topics:
 
+What data do we collect?
+How do we collect your data?
+How will we use your data?
+How do we store your data?
+Marketing
+What are your data protection rights?
+What are cookies?
+How do we use cookies?
+What types of cookies do we use?
+How to manage your cookies
+Privacy policies of other websites
+Changes to our privacy policy
+How to contact us
+How to contact the appropriate authorities
+What data do we collect?
+Our Company collects the following data:
 
-## 1. Who controls your personal data and how to contact us?
-Only the administrators of our servers have access to the stored information. 
-		
-## 3. How will your personal data be used?
-We will use the personal data to:
-* To provide the user access to the service
-* To authenticate the user
-* To better understand the needs of the users and guide future improvements of the service
-* To check that the Terms of Use of the service are followed
-* To conduct and monitor data protection activities
-* To create anonymous usage statistics
-* To conduct and monitor security activities
-* More specifically:
-* We use Google Analytics to compile web access and usage.
-* We use user's emails to compile usage statistics.
-* We compute user's number of sequences and residues uploaded to compile usage statistics.
+Personal identification information (Name, email address, phone number, etc.)
+[Add any other data your company collects]
+How do we collect your data?
+You directly provide Our Company with most of the data we collect. We collect data and process data when you:
 
-4. Who will have access to your personal data?
-The personal data might be exposed to: 
-* Authorised PhyloCloud staff. 
-* Auth0 
+Register online or place an order for any of our products or services.
+Voluntarily complete a customer survey or provide feedback on any of our message boards or via email.
+Use or view our website via your browser’s cookies.
+[Add any other ways your company collects data]
+Our Company may also receive your data indirectly from the following sources:
 
-## 5. Will your personal data be transferred to third countries (i.e. countries not part of EU/EAA) and/or international organisations?
-Personal data is transferred to the following service provider based in a third country which PhyloCloud relies on to provide the service:
+[Add any indirect source of data your company has]
+How will we use your data?
+Our Company collects your data so that we can:
 
-Google Analytics
-Google LLC
-1600 Amphitheatre Parkway
-Mountain View, CA 94043
-United States
+Process your order and manage your account.
+Email you with special offers on other products and services we think you might like.
+[Add how else your company uses data]
+If you agree, Our Company will share your data with our partner companies so that they may offer you their products and services.
 
-There are no personal data transfers to international organisations.
+[List organizations that will receive data]
+When Our Company processes your order, it may send your data to, and also use the resulting information from, credit reference agencies to prevent fraudulent purchases.
 
-## 6. How long do we keep your personal data?
-Any personal data directly obtained from you will be retained as long as the service is live, even if you stop using the service. We will keep the personal data for the minimum amount of time possible to ensure legal compliance and to facilitate internal and external audits if they arise.
+How do we store your data?
+Our Company securely stores your data at [enter the location and describe security precautions taken].
 
-## 7. Your rights regarding your personal data
-You have the right to:
+Our Company will keep your [enter type of data] for [enter time period]. Once this time period has expired, we will delete your data by [enter how you delete users’ data].
 
-Not be subject to decisions based solely on an automated processing of data (i.e. without human intervention) without you having your views taken into consideration.
-Request at reasonable intervals and without excessive delay or expense, information about the personal data processed about you. Under your request we will inform you in writing about, for example, the origin of the personal data or the preservation period.
-Request information to understand data processing activities when the results of these activities are applied to you.
-Object at any time to the processing of your personal data unless we can demonstrate that we have legitimate reasons to process your personal data.
-Request free of charge and without excessive delay rectification or erasure of your personal data if we have not been processing it respecting the CBGP Internal Policy for Data Protection.
-It must be clarified that rights 4 and 5 are only available whenever the processing of your personal data is not necessary to:
+Marketing
+Our Company would like to send you information about products and services of ours that we think you might like, as well as those of our partner companies.
 
-Comply with a legal obligation.
-Perform a task carried out in the public interest.
-Exercise authority as a data controller.
-Archive for purposes in the public interest, or for historical research purposes, or for statistical purposes.
-Establish, exercise or defend legal claims.
+[List organizations that will receive data]
+If you have agreed to receive marketing, you may always opt out at a later date.
+
+You have the right at any time to stop Our Company from contacting you for marketing purposes or giving your data to other members of the Our Company Group.
+
+If you no longer wish to be contacted for marketing purposes, please click here.
+
+What are your data protection rights?
+Our Company would like to make sure you are fully aware of all of your data protection rights. Every user is entitled to the following:
+
+The right to access – You have the right to request Our Company for copies of your personal data. We may charge you a small fee for this service.
+
+The right to rectification – You have the right to request that Our Company correct any information you believe is inaccurate. You also have the right to request Our Company to complete the information you believe is incomplete.
+
+The right to erasure – You have the right to request that Our Company erase your personal data, under certain conditions.
+
+The right to restrict processing – You have the right to request that Our Company restrict the processing of your personal data, under certain conditions.
+
+The right to object to processing – You have the right to object to Our Company’s processing of your personal data, under certain conditions.
+
+The right to data portability – You have the right to request that Our Company transfer the data that we have collected to another organization, or directly to you, under certain conditions.
+
+If you make a request, we have one month to respond to you. If you would like to exercise any of these rights, please contact us at our email:
+
+Call us at:
+
+Or write to us:
+
+Cookies
+Cookies are text files placed on your computer to collect standard Internet log information and visitor behavior information. When you visit our websites, we may collect information from you automatically through cookies or similar technology
+
+For further information, visit allaboutcookies.org.
+
+How do we use cookies?
+Our Company uses cookies in a range of ways to improve your experience on our website, including:
+
+Keeping you signed in
+Understanding how you use our website
+[Add any uses your company has for cookies]
+What types of cookies do we use?
+There are a number of different types of cookies, however, our website uses:
+
+Functionality – Our Company uses these cookies so that we recognize you on our website and remember your previously selected preferences. These could include what language you prefer and location you are in. A mix of first-party and third-party cookies are used.
+Advertising – Our Company uses these cookies to collect information about your visit to our website, the content you viewed, the links you followed and information about your browser, device, and your IP address. Our Company sometimes shares some limited aspects of this data with third parties for advertising purposes. We may also share online data collected through cookies with our advertising partners. This means that when you visit another website, you may be shown advertising based on your browsing patterns on our website.
+[Add any other types of cookies your company uses]
+How to manage cookies
+You can set your browser not to accept cookies, and the above website tells you how to remove cookies from your browser. However, in a few cases, some of our website features may not function as a result.
+
+Privacy policies of other websites
+The Our Company website contains links to other websites. Our privacy policy applies only to our website, so if you click on a link to another website, you should read their privacy policy.
+
+Changes to our privacy policy
+Our Company keeps its privacy policy under regular review and places any updates on this web page. This privacy policy was last updated on 9 January 2019.
+
+How to contact us
+If you have any questions about Our Company’s privacy policy, the data we hold on you, or you would like to exercise one of your data protection rights, please do not hesitate to contact us.
+
+Email us at:
+
+Call us:
+
+Or write to us at:
+
+How to contact the appropriate authority
+Should you wish to report a complaint or if you feel that Our Company has not addressed your concern in a satisfactory manner, you may contact the Information Commissioner’s Office.
+
+Email:
+
+Address
