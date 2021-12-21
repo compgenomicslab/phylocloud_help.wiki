@@ -21,7 +21,7 @@ If you already have a tree, PhyloCloud implemented the state-of-art tree visuali
 # UploadTree
 One of the core features in PhyloCloud is to allow user upload multiple trees as a collection. Click the [Upload tree](https://phylocloud.cgmlab.org/) button at the top right corner of the page to open the upload panel.
 
-![uploadTree](./img/uploadtree2.jpeg)
+![uploadTree](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/uploadtree2.jpeg)
 
 Input trees are expected to be in plain text files which not bigger than 50MB(~500,000 tips), and at the moment we support Newick format and parse with ETE Toolkit, for further imformation about newick format, please check [ETE Toolkit](http://etetoolkit.org/docs/latest/tutorial/tutorial_trees.html#reading-newick-trees)
 
