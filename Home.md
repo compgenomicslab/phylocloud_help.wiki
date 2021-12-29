@@ -39,3 +39,13 @@ Once the job has submit, it will be redirect to result page with job id. After a
 ``` *Noted users should remember the job id otherwise it will be lost. ```
 
 # BrowseTree
+In phylocloud we have storage a several of featured collections which is public and open for browsing and download. Click [Featured Collection](https://phylocloud.cgmlab.org/public_cloud/) to enter the public collection portal. Once your interested collection, click the collection title and entered the collection page.
+
+Here we show example of [eggNOG5](https://phylocloud.cgmlab.org/collection_page/61c3074a7b69b966754c2c4e/) collection:
+
+![eggNOG5Collection](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/eggNOG5.jpeg)
+
+- Trees of collection are displayed as tree cards with thumnails, with treecard you can find basic information of each tree, such as owner, title, and download button of tree and alignment(if there is)
+- User can search trees by <strong>tree title</strong> or <strong>node</strong>'s name against public collection or own collection. When users are at collection page, the search filter will switch to Current Collection where allows user to search within collection
+
+
