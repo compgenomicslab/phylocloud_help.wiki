@@ -11,7 +11,7 @@ Welcome! PhyloCloud is an easy-to-use online platform for operating and interpre
 Besides of common usage for trees management, we also provide various phylogenetic tools to conduct various analysis
 
  - [Compare tree topologies](#comparetree)
- - [Tree annotation](#annotatetree) with taxonomic information
+ - [Sequence placement](#sequenceplacement)
  - [Query taxonomy databases](#taxaquery) 
 
 If you already have a tree, PhyloCloud implemented the state-of-art tree visualizing engine and provide various options for further modification or analysis.
