@@ -84,7 +84,7 @@ statistic difference. The reported values are:
 # TaxaQuery
 Phylocloud allows to download, parse and query a local copy of the NCBI/GTDB taxonomy database.
 
-Query by Ids:
+Query by Ids:\
 ![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/taxaexample1.jpeg)
 ![taxaexample2](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/taxaexample2.jpeg)
 
