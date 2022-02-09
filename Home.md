@@ -91,4 +91,13 @@ Query by Ids:\
 Taxa tree result will be shown below
 ![taxaquery](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/taxaquery1.jpeg)
 
+# TreePage
+Once upload your tree, you are able to visualize it on the TreePage
 
+if you want to perform any analysis or annotations, such as taxonomic or evolutionary detection, click the <strong>Analyze</string> from the navigator
+
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treepage1.jpeg)
+
+if you want to perform any tree editing, such as node labeling, layouts editing, click the  <strong>Control Panel</string> on top left corner or right click to target node
+
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treepage2.jpeg)
