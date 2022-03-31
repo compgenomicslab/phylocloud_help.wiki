@@ -103,3 +103,54 @@ if you want to perform any analysis or annotations, such as taxonomic or evoluti
 if you want to perform any tree editing, such as node labeling, layouts editing, click the  <strong>Control Panel</string> on top left corner or right click to target node
 
 ![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treepage2.png)
+
+# TreeAnnotation
+
+if you want to perform any analysis or annotations, such as taxonomic or evolutionary detection, click the <strong>Analyze</string> from the navigator
+
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treepage1.png)
+
+Currently we provide four options of analysis:
+
+## 1) Taxonomic annotation
+This action will extract taxa information from the tree leaves and annotated the tree accordingly.
+
+By default, NCBI/GTDB TaxIDs will be extracted from the leaf names by splitting by the dot symbol (e.g, delimiter='.'), and taking the first element of the string (index=0), and choose NCBI or GTDB for Taxa DB.
+
+NCBI annotation example https://phylocloud.cgmlab.org/tree_page/61c3061f33448902b5c2882b/
+
+GTDB annotation example https://phylocloud.cgmlab.org/tree_page/6234703aa614694328db1570/
+
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeannotate1.png)
+
+After select correctly column info, click Annotate
+
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeannotate2.png)
+
+Taxa info will be activated in tree layouts at aligned panel
+
+
+## 2) Evolutionary annotation
+This action will scan tree topology and use species information of each leaf to infer speciation and duplication events.
+
+By deafult, species names are extracted by splitting leaf names by the dot symbol (delimiter='.'), and taking the first element (index=0)
+
+Check example https://phylocloud.cgmlab.org/tree_page/62458ebb0d85d1b583543600/
+
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeevol1.png)
+
+In this example case, delimiter is "_", so we need to replace "." with `_` . 
+
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeevol2.jpg)
+
+After annotation, Speciation events are lable as blue dots, and Duplication is red dots at the last comman ancestors 
+
+## 3) Link to Alignment
+
+This action will link a multiple sequence alignment to the current tree.
+
+check example tree https://phylocloud.cgmlab.org/tree_page/6245c056721288d60d0041ab/
+with demo msa 
+
+After added alignment file, click `Alignment` layout on `Control panel`, alignment layout will be displayed
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treealign1.png)
