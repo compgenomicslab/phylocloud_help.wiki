@@ -150,7 +150,7 @@ After annotation, Speciation events are lable as blue dots, and Duplication is r
 This action will link a multiple sequence alignment to the current tree.
 
 check example tree https://phylocloud.cgmlab.org/tree_page/6245c056721288d60d0041ab/
-with demo msa 
+with demo msa(https://github.com/compgenomicslab/phylocloud_help/blob/main/data/taxatree.aln.fa) 
 
 After added alignment file, click `Alignment` layout on `Control panel`, alignment layout will be displayed
 ![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treealign1.png)
