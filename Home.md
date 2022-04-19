@@ -97,10 +97,6 @@ Once upload your tree, you are able to visualize it on the TreePage
 
 ![quickstart](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/figure_2_test_5_caption_2.jpg)
 
-if you want to perform any analysis or annotations, such as taxonomic or evolutionary detection, click the <strong>Analyze</string> from the navigator
-
-![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treepage1.png)
-
 if you want to perform any tree editing, such as node labeling, layouts editing, click the  <strong>Control Panel</string> on top left corner or right click to target node
 
 ![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treepage2.png)
