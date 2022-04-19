@@ -16,7 +16,8 @@ Besides of common usage for trees management, we also provide various phylogenet
 
 If you already have a tree, PhyloCloud implemented the state-of-art tree visualizing engine and provide various options for further modification or analysis.
 
-- [Tree visualization](#treepage) with further analysis
+- [Tree visualization](#treepage) with different tree edition, anaylsis and annotation
+- [Tree Annotation](#treeannotation) annotate trees with taxonomic, evolutionary events
 
 # UploadTree
 One of the core features in PhyloCloud is to allow user upload multiple trees as a collection. Click the [Upload tree](https://phylocloud.cgmlab.org/) button at the top right corner of the page to open the upload panel.
