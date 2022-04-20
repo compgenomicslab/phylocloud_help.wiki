@@ -1,7 +1,7 @@
 # Overview
 Welcome! [PhyloCloud](https://phylocloud.cgmlab.org/) is an easy-to-use online platform for operating and interpreting phylogenetic trees and multiple sequence alignments, serving as a bridge between complex phylogenomic frameworks and non-expert users. Users can browse the public tree collections or build and save your own trees at your own workplace both registerially and anonymously. https://phylocloud.cgmlab.org/
 
-![uploadTree](./img/phylocloud_graphical_abstract.png)
+![uploadTree](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/phylocloud_graphical_abstract.png)
 
 # Quick Start
  PhyloCloud provides entry point to annotated data and tools for phylogenomic research, regardless of whether registered or anonymous users. The home page of PhyloCloud indicates the most typical features so you can quickly start using PhyloCloud:
@@ -25,7 +25,7 @@ If you already have a tree, PhyloCloud implemented the state-of-art tree visuali
 # UploadTree
 One of the core features in PhyloCloud is to allow user upload multiple trees as a collection. Click the [Upload tree](https://phylocloud.cgmlab.org/) button at the top right corner of the page to open the upload panel.
 
-![uploadTree](./img/uploadtree2.jpeg)
+![uploadTree](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/uploadtree2.jpeg)
 
 Input trees are expected to be in plain text files which not bigger than 50MB(~500,000 tips), and at the moment we support Newick format and parse with ETE Toolkit, for further imformation about newick format, please check [ETE Toolkit](http://etetoolkit.org/docs/latest/tutorial/tutorial_trees.html#reading-newick-trees)
 
@@ -40,7 +40,7 @@ In phylocloud we have storage a several of featured collections which is public 
 
 Here we show example of [eggNOG5](https://phylocloud.cgmlab.org/collection_page/61c3074a7b69b966754c2c4e/) collection:
 
-![eggNOG5Collection](./img/eggNOG5.jpeg)
+![eggNOG5Collection](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/eggNOG5.jpeg)
 
 - Trees of collection are displayed as tree cards with thumnails, with treecard you can find basic information of each tree, such as owner, title, and download button of tree and alignment(if there is)
 - User can search trees by <strong>tree title</strong> or <strong>node</strong>'s name against public collection or own collection. When users are at collection page, the search filter will switch to Current Collection where allows user to search within collection
@@ -58,13 +58,13 @@ Phylocloud allows users to compute topological distances between trees and compa
 
 Comparison result will be shown below, it consists of two part:
 
-![treecompare1](./img/treecompare1.jpg)
+![treecompare1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treecompare1.jpg)
 
 the first part is the topological comparisons, 
 - once you hover to the target node, it shows the features of the node and the corresponding note in the comparing target will be highlighted.
 - mismatches can be tracked up to internal nodes which are highlighted as red dot
 
-![treecompare2](./img/treecompare2.jpg)
+![treecompare2](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treecompare2.jpg)
 
 
 the second part is a statistic summary which contains the information of 
@@ -85,15 +85,15 @@ statistic difference. The reported values are:
 Phylocloud allows to download, parse and query a local copy of the NCBI/GTDB taxonomy database.
 
 Query by Ids:
-![taxaexample1](./img/taxaexample1.jpeg)
-![taxaexample2](./img/taxaexample2.jpeg)
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/taxaexample1.jpeg)
+![taxaexample2](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/taxaexample2.jpeg)
 
 Taxa tree result will be shown below
-![taxaquery](./img/taxaquery1.jpeg)
+![taxaquery](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/taxaquery1.jpeg)
 
 # TreePage
 Once upload your tree, you are able to visualize it on the TreePage
-![quickstart](./img/figure_2_test_5_caption_2.jpg)
+![quickstart](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/figure_2_test_5_caption_2.jpg)
 
 ## A) General Interface
 PhyloCloud uses the new visualisation framework implemented in ETE 4.0, which allows for the interactive exploration of huge phylogenies based on a context-based adaptive zooming strategy. It allows for quick searches within large tree topologies, where each search can be associated to a different label and colour. By hover over target node or clade, it shows properties information(if there is any) of related node. By default, ecah node contain three basic properties, <em>name</em>,  <em>dist</em>, and <em>support</em>.
@@ -125,11 +125,11 @@ NCBI annotation example https://phylocloud.cgmlab.org/tree_page/61c3061f33448902
 
 GTDB annotation example https://phylocloud.cgmlab.org/tree_page/6234703aa614694328db1570/
 
-![taxaexample1](./img/treeannotate1.png)
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeannotate1.png)
 
 After select correctly column info, click Annotate
 
-![taxaexample1](./img/treeannotate2.png)
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeannotate2.png)
 
 Taxa info will be activated in tree layouts at aligned panel
 
@@ -142,11 +142,11 @@ By deafult, species names are extracted by splitting leaf names by the dot symbo
 
 Check example https://phylocloud.cgmlab.org/tree_page/62458ebb0d85d1b583543600/
 
-![taxaexample1](./img/treeevol1.png)
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeevol1.png)
 
 In this example case, delimiter is "_", so we need to replace "." with `_` . 
 
-![taxaexample1](./img/treeevol2.jpg)
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeevol2.jpg)
 
 After annotation, Speciation events are lable as blue dots, and Duplication is red dots at the last comman ancestors 
 
@@ -158,14 +158,14 @@ check example tree https://phylocloud.cgmlab.org/tree_page/6245c056721288d60d004
 with demo msa 
 
 After added alignment file, click `Alignment` layout on `Control panel`, alignment layout will be displayed
-![taxaexample1](./img/treealign1.png)
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treealign1.png)
 
 *Noted the above changes can be either discarded after testing or saved permanently into the database by clicking <strong>Save Changes </strong> on the top right corner
 
 # TreeExport
 the Export tab provide tree export functions. Depending on the export format selected, several additional options are available:
 
-![taxaexample1](./img/treeexport.png)
+![taxaexample1](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/treeexport.png)
 
 - <strong>Text</strong> where users can choose to download plain newick file or full annotated newick containning all features information
 
