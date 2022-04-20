@@ -150,7 +150,7 @@ In this example case, delimiter is "_", so we need to replace "." with `_` .
 
 After annotation, Speciation events are lable as blue dots, and Duplication is red dots at the last comman ancestors 
 
-## 3) Link to Alignment
+### 3) Link to Alignment
 
 This action will link a multiple sequence alignment to the current tree.
 
