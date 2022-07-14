@@ -3,7 +3,7 @@ Welcome! [PhyloCloud](https://phylocloud.cgmlab.org/) is an easy-to-use online p
 
 If you use PhyloCloud, please cite 
 ```
-hello
+Ziqi Deng, Jorge Botas, Carlos P Cantalapiedra, Ana Hernández-Plaza, Jordi Burguet-Castell, Jaime Huerta-Cepas, PhyloCloud: an online platform for making sense of phylogenomic data, Nucleic Acids Research, Volume 50, Issue W1, 5 July 2022, Pages W577–W582, https://doi.org/10.1093/nar/gkac324
 ```
 ![uploadTree](https://github.com/compgenomicslab/phylocloud_help/blob/main/img/phylocloud_graphical_abstract.png)
 
